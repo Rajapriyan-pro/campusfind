@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register | CampusFind</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<header id="nav"></header>
+<main>
+<section class="alt"><div class="wrap form auth-form" style="max-width:520px"><span class="eyebrow">JOIN YOUR CAMPUS</span><h1>Create your account</h1><p class="muted">Make it easier for your community to help reunite you with your belongings.</p>
+<form class="card" data-form="register" method="post" novalidate>
+<label>Student name<input type="text" name="name" autocomplete="name" placeholder="Your full name" required ></label>
+<label>College email<input type="email" name="email" autocomplete="email" placeholder="you@college.edu" required ></label>
+<label>Student ID<input type="text" name="student_id" autocomplete="off" placeholder="Your campus ID" required ></label>
+<div><label>Password<input type="password" name="password" autocomplete="new-password" placeholder="At least 8 characters" required data-min="8"><button type="button" class="toggle">Show password</button></label></div>
+<div><label>Confirm password<input type="password" name="confirm_password" autocomplete="new-password" placeholder="Enter password again" required ><button type="button" class="toggle">Show password</button></label></div>
+<div class="row"><button class="btn" type="submit">Register</button></div>
+<p class="message" role="status"></p><p>Already registered? <a href="login.html">Login</a></p>
+</form></div></section>
+</main>
+<footer id="foot"></footer>
+<script src="/static/js/main.js"></script>
+<script src="/static/js/forms.js"></script>
+</body>
+</html>

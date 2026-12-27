@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Report Found Item | CampusFind</title>
+
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header id="nav"></header>
+
+    <main>
+        <section class="alt">
+            <div class="wrap form">
+
+                <span class="eyebrow">THANK YOU FOR LOOKING OUT</span><h1>Report a found item</h1><p class="muted">Your report may be exactly what another student needs. Share public details, then keep one identifying clue private for verification.</p>
+
+                <form
+                    class="card"
+                    data-form="found"
+                    method="post"
+                    enctype="multipart/form-data"
+                    novalidate
+                >
+
+                    <div class="fields">
+
+                        <!-- Item Name -->
+                        <label>
+                            Item name
+                            <input
+                                type="text"
+                                name="item_name"
+                                required
+                            >
+                        </label>
+
+                        <!-- Category -->
+                        <label>
+                            Category
+                            <select name="category" required>
+                                <option value="">Choose one</option>
+                                <option value="Electronics">Electronics</option>
+                                <option value="Bags">Bags</option>
+                                <option value="Books">Books</option>
+                                <option value="Accessories">Accessories</option>
+                                <option value="Documents">Documents</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </label>
+
+                        <!-- Brand -->
+                        <label>
+                            Brand
+                            <input
+                                type="text"
+                                name="brand"
+                            >
+                        </label>
+
+                        <!-- Colour -->
+                        <label>
+                            Colour
+                            <input
+                                type="text"
+                                name="colour"
+                                required
+                            >
+                        </label>
+
+                        <!-- Public Description -->
+                        <label class="full">
+                            Public description
+                            <textarea
+                                name="description"
+                                rows="3"
+                                placeholder="Describe the item without revealing private identifying details."
+                                required
+                            ></textarea>
+                        </label>
+
+                        <!-- Found Location -->
+                        <label>
+                            Found Location
+                            <input
+                                type="text"
+                                name="location"
+                                required
+                            >
+                        </label>
+
+                        <!-- Date Found -->
+                        <label>
+                            Date Found
+                            <input
+                                type="date"
+                                name="item_date"
+                                required
+                            >
+                        </label>
+
+                        <!-- Time Found -->
+                        <label>
+                            Approximate Time Found
+                            <input
+                                type="time"
+                                name="time"
+                            >
+                        </label>
+
+                        <!-- Item Photograph -->
+                        <label>
+                            Item Photograph
+                            <input
+                                type="file"
+                                name="image"
+                                accept="image/jpeg,image/png,image/webp"
+                            >
+                        </label>
+
+                        <!-- Image Preview -->
+                        <img
+                            class="preview full"
+                            alt="Selected photo preview"
+                            hidden
+                        >
+
+                        <!-- Private Identifying Detail -->
+                        <label class="full">
+                            Private identifying detail
+
+                            <textarea
+                                name="private_detail"
+                                rows="2"
+                                autocomplete="off"
+                                placeholder="Enter a unique identifying detail used to verify ownership."
+                                required
+                            ></textarea>
+
+                            <small class="muted">
+                                Never shown publicly. Used only to verify ownership.
+                            </small>
+                        </label>
+
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="row">
+
+                        <button class="btn" type="submit">
+                            Submit Found Item
+                        </button>
+
+                        <button class="btn outline" type="reset">
+                            Clear Form
+                        </button>
+
+                    </div>
+
+                    <!-- Submission Message -->
+                    <p class="message" role="status"></p>
+
+                </form>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="foot"></footer>
+
+    <!-- JavaScript -->
+    <script src="/static/js/main.js"></script>
+    <script src="/static/js/forms.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dashboard | CampusFind</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <header id="nav"></header>
+
+    <main>
+        <section>
+            <div class="wrap">
+
+                <!-- Welcome -->
+                <span class="eyebrow">YOUR CAMPUS HUB</span><h1 id="welcome">Welcome</h1>
+                <p class="muted">
+                    Your personal CampusFind dashboard.
+                </p>
+
+                <!-- Dashboard Statistics -->
+                <div class="grid" id="stats"></div>
+
+                <!-- Report Item Buttons -->
+                <div class="card report-prompt">
+                    <span class="icon">add_circle</span><h2>Have an item to report?</h2>
+                    <p class="muted">
+                        Lost something or found something on campus?
+                        Submit a report here.
+                    </p>
+
+                    <a href="/report_lost.html" class="btn">
+                        Report Lost Item
+                    </a>
+
+                    <a href="/report_found.html" class="btn">
+                        Report Found Item
+                    </a>
+                </div>
+
+                <!-- Dashboard Tabs -->
+                <div class="tabs">
+                    <button class="btn outline" data-tab="reports">
+                        My Reports
+                    </button>
+
+                    <button class="btn outline" data-tab="matches">
+                        Smart Matches
+                    </button>
+
+                    <button class="btn outline" data-tab="claims">
+                        My Claims
+                    </button>
+
+                    <button class="btn outline" data-tab="alerts">
+                        Notifications
+                    </button>
+
+                    <button class="btn outline" data-tab="me">
+                        Profile
+                    </button>
+                </div>
+
+                <!-- My Reports -->
+                <div data-panel="reports" class="grid" id="mine">
+                    <p>Loading your reports...</p>
+                </div>
+
+                <!-- Smart Matches -->
+                <div data-panel="matches">
+                    <h2>Smart Matches</h2>
+                    <p class="muted">
+                        Possible matches for your lost items.
+                    </p>
+
+                    <div class="grid" id="match-list">
+                        <p>Searching for possible matches...</p>
+                    </div>
+                </div>
+
+                <!-- My Claims -->
+                <div data-panel="claims">
+                    <h2>My Claims</h2>
+                    <div id="claims-list" class="grid">
+                        <p>Your claims will appear here.</p>
+                    </div>
+                </div>
+
+                <!-- Notifications -->
+                <div data-panel="alerts">
+                    <h2>Notifications</h2>
+                    <div id="notifications-list" class="grid">
+                        <p>No notifications available yet.</p>
+                    </div>
+                </div>
+
+                <!-- Profile -->
+                <div data-panel="me" class="card">
+                    <h2>My Profile</h2>
+                    <p id="profile">Loading profile...</p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer id="foot"></footer>
+
+    <script src="/static/js/main.js"></script>
+    <script src="/static/js/dashboard.js"></script>
+</body>
+</html>

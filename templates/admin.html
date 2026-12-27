@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin | CampusFind</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<header id="nav"></header>
+
+<main>
+    <section>
+        <div class="wrap">
+            <span class="eyebrow">CAMPUS OPERATIONS</span><h1>Admin dashboard</h1>
+            <p class="muted">Review reports and securely verify ownership claims.</p>
+
+            <div class="grid" id="stats"></div>
+
+            <h2>Recent reports</h2>
+            <div class="table card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Type</th>
+                            <th>Status</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody id="reports"></tbody>
+                </table>
+            </div>
+
+            <h2>Claim verification queue</h2>
+            <div class="table card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Claim ID</th>
+                            <th>Item</th>
+                            <th>Claimant</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="claims"></tbody>
+                </table>
+            </div>
+
+            <section id="verificationPanel" class="card" hidden>
+                <h2>Private Verification Details</h2>
+                <div id="verificationDetails"></div>
+                <button class="btn outline" id="closeVerification">
+                    Close
+                </button>
+            </section>
+        </div>
+    </section>
+</main>
+
+<footer id="foot"></footer>
+
+<script src="/static/js/main.js"></script>
+<script src="/static/js/admin.js"></script>
+
+</body>
+</html>

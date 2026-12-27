@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Item details | CampusFind</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<header id="nav"></header>
+<main>
+<section><div class="wrap"><a class="back-link" href="items.html">← &nbsp;Back to browse</a><div id="details"><p>Loading item...</p></div></div></section>
+<dialog id="claim" aria-labelledby="claim-title">
+<h2 id="claim-title">Verify ownership</h2>
+<p>Many items look alike. Tell us something only the owner would know, such as a mark, a sticker or what is inside.</p>
+<form data-form="claim" method="post" novalidate>
+<input type="hidden" name="item_id" id="item-id">
+<label>Private identifying detail<textarea name="private_detail" rows="3" data-min="10" required autocomplete="off"></textarea><small class="muted">This detail is for verification only. It is not displayed on public item listings.</small></label>
+<div class="row"><button class="btn teal" type="submit">Submit claim</button><button class="btn outline" type="button" id="close-claim">Close</button></div>
+<p class="message" role="status"></p>
+</form></dialog>
+</main>
+<footer id="foot"></footer>
+<script src="/static/js/main.js"></script>
+<script src="/static/js/forms.js"></script>
+</body>
+</html>

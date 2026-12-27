@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browse items | CampusFind</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<header id="nav"></header>
+<main>
+<section><div class="wrap"><span class="eyebrow">CAMPUS COMMUNITY</span><h1>Browse reported items</h1><p class="muted">Search recent lost and found reports. Private ownership details are never shown here.</p>
+<div class="filters">
+<input id="q" type="search" placeholder="Search name or keyword" aria-label="Search">
+<select id="status" aria-label="Lost or found"><option value="">Lost and found</option><option>Lost</option><option>Found</option></select>
+<select id="category" aria-label="Category"><option value="">All categories</option><option>Electronics</option><option>Bags</option><option>Books</option><option>Accessories</option><option>Documents</option><option>Other</option></select>
+<select id="location" aria-label="Location"><option value="">All locations</option></select>
+<select id="sort" aria-label="Sort"><option value="new">Newest first</option><option value="old">Oldest first</option></select>
+</div>
+<div class="grid" id="results"></div>
+<p id="empty" hidden>No items match. Try another word or clear a filter.</p>
+</div></section>
+</main>
+<footer id="foot"></footer>
+<script src="/static/js/main.js"></script>
+<script src="/static/js/search.js"></script>
+</body>
+</html>
