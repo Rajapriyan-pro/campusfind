@@ -1,13 +1,14 @@
-import os
 
+import os
 import mysql.connector
 
 def get_db_connection():
     connection = mysql.connector.connect(
-        host=os.environ.get("MYSQL_HOST", "localhost"),
-        user=os.environ.get("MYSQL_USER", "root"),
-        password=os.environ["MYSQL_PASSWORD"],
-        database=os.environ.get("MYSQL_DATABASE", "campusfind")
+        host=os.environ["MYSQLHOST"],
+        port=int(os.environ.get("MYSQLPORT", 3306)),
+        user=os.environ["MYSQLUSER"],
+        password=os.environ["MYSQLPASSWORD"],
+        database=os.environ["MYSQLDATABASE"]
     )
 
     return connection
